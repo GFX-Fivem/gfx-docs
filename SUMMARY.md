@@ -85,16 +85,15 @@
 * [Airdrop](scripts/gfx-airdrop.md)
 * [Banking](scripts/gfx-banking.md)
 
+## Multichar Bundle
+
+* [Loading Screen, Multicharacter & Spawn Selector](scripts/gfx-multichar-bundle.md)
+
 ## UI Scripts
 
 * [HUD](scripts/gfx-hud.md)
 * [HUD ATY](scripts/gfx-hud_aty.md)
 * [Pause Menu](scripts/gfx-pausemenu.md)
-* [Loading Screen](scripts/gfx-loading.md)
-* [Loading Screen ATY](scripts/gfx-loadingscreen_aty.md)
-* [Loading Screen ATY 2](scripts/gfx-loadingscreen_aty-2.md)
-* [Spawn Selector](scripts/gfx-spawnselector.md)
-* [Multi Char](scripts/gfx-multichar.md)
 * [Dialog](scripts/gfx-dialog.md)
 * [Radio](scripts/gfx-radio.md)
 * [Interact](scripts/gfx-interact.md)
