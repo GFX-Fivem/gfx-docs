@@ -1,0 +1,86 @@
+{
+  "gfx-airdrop": {
+    "version": "1.0.0"
+  },
+  "gfx-chat": {
+    "version": "1.0.0"
+  },
+  "gfx-crafting-v2": {
+    "version": "1.0.0"
+  },
+  "gfx-cuffsystem": {
+    "version": "1.0.0"
+  },
+  "gfx-drugempire": {
+    "version": "1.0.0"
+  },
+  "gfx-dui-lb": {
+    "version": "1.0.0"
+  },
+  "gfx-fuel": {
+    "version": "1.0.0"
+  },
+  "gfx-hacker": {
+    "version": "1.0.0"
+  },
+  "gfx-laptop": {
+    "version": "0.1.0"
+  },
+  "gfx-lib": {
+    "version": "1.2.0"
+  },
+  "gfx-loadingscreen": {
+    "version": "0.1.0"
+  },
+  "gfx-multicharv2": {
+    "version": "2.0.0"
+  },
+  "gfx-notify": {
+    "version": "1.0.0"
+  },
+  "gfx-pawnshop": {
+    "version": "1.0"
+  },
+  "gfx-phone": {
+    "version": "0.1.0"
+  },
+  "gfx-pvpchat": {
+    "version": "1.0.0"
+  },
+  "gfx-pvphud": {
+    "version": "1.0"
+  },
+  "gfx-pvpshop": {
+    "version": "1.0.0"
+  },
+  "gfx-racing": {
+    "version": "1.0.0"
+  },
+  "gfx-radio": {
+    "version": "1.0.0"
+  },
+  "gfx-secondhand": {
+    "version": "1.1"
+  },
+  "gfx-smoothcam": {
+    "version": "1.0.0"
+  },
+  "gfx-spawnselector": {
+    "version": "1.0.0"
+  },
+  "gfx-spawnv2": {
+    "version": "2.0.2"
+  },
+  "gfx-squad-remake": {
+    "version": "1.0.0"
+  },
+  "gfx-tebexshop": {
+    "version": "1.0.0"
+  },
+  "gfx-vote": {
+    "version": "1.0.0"
+  },
+  "gfx-weed": {
+    "version": "1.0.0"
+  }
+}
