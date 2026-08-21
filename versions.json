@@ -27,12 +27,15 @@
     "version": "0.1.0"
   },
   "gfx-lib": {
-    "version": "1.2.0"
+    "note": "Update notifier now covers every gfx resource; LoadModel names the model that failed",
+    "version": "1.3.0"
   },
   "gfx-loadingscreen": {
+    "note": "Playable music, Discord changelog and staff roster, shared theme editor",
     "version": "0.1.0"
   },
   "gfx-multicharv2": {
+    "note": "Preview peds load the right body; purchasable character slots; shared theme editor",
     "version": "2.0.0"
   },
   "gfx-notify": {
@@ -69,6 +72,7 @@
     "version": "1.0.0"
   },
   "gfx-spawnv2": {
+    "note": "Map tiles restored after the old CDN went down",
     "version": "2.0.2"
   },
   "gfx-squad-remake": {
