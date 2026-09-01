@@ -1,6 +1,8 @@
 # GFX Crew
 A full-featured crew/gang management system with an interactive NUI menu, allowing players to create, join, and manage crews with member tracking, kill/death statistics, leaderboards, role-based permissions, crew chat, announcements, and map blips.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6233648)**
+
 ## Info
 | Key | Value |
 |-----|-------|

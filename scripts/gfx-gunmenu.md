@@ -1,5 +1,7 @@
 # gfx-gunmenu
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5911340)**
 ## Info
 
 | Key | Value |

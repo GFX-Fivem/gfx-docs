@@ -2,6 +2,8 @@
 
 A second-hand vehicle marketplace for FiveM where players can sell their owned vehicles at configurable parking lots and other players can browse, test drive, and purchase them. Includes NUI interface, license plate editing, offline selling support, and job-restricted parking lots.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6187082)**
+
 ---
 
 ## Info

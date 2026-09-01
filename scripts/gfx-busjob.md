@@ -2,6 +2,8 @@
 
 A bus driver job script that allows players to pick routes, drive a bus along predefined stops, pick up and drop off NPC passengers, and earn money through ticket sales and route salaries. Features an interactive NUI menu, leveling system, crash fines, and live worker tracking.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6390616)**
+
 ## Info
 
 | Key | Value |

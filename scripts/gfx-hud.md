@@ -2,6 +2,8 @@
 
 A full-featured player HUD for FiveM, displaying health, armor, stamina, hunger, thirst, voice proximity, compass/heading, location, and a vehicle speedometer with gear, fuel, and engine health indicators. Includes a player info panel with job, money, server time, player count, and server ID. Supports both QBCore and ESX frameworks.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5538380)**
+
 ---
 
 ## Info

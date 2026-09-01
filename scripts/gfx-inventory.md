@@ -2,6 +2,8 @@
 
 A standalone inventory system for FiveM with weight-based slot management, a 6-slot hotbar, stash locations, weapon equipping, and a vanilla NUI interface — no framework dependency required.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5430805)**
+
 ---
 
 ## Info

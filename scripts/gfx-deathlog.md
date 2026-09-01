@@ -1,5 +1,7 @@
 # gfx-deathlog
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6480273)**
 ## Info
 
 | Key | Value |

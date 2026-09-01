@@ -2,6 +2,8 @@
 
 A daily gift/reward system for FiveM servers. Players interact with an NPC to claim sequential daily rewards on a 24-hour cooldown. Supports item, money, and vehicle rewards with a NUI interface. After claiming all rewards, the cycle resets.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5340545)**
+
 ## Info
 
 | Key | Value |

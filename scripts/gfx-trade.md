@@ -2,6 +2,8 @@
 
 A player-to-player item trading system with a modern NUI interface. Players can send trade requests, select items from their inventories, and complete secure two-party trades with a mutual accept system.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5594466)**
+
 ---
 
 ## Info

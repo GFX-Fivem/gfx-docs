@@ -2,6 +2,8 @@
 
 A weapon attachment customization script for FiveM that allows players to equip and remove weapon attachments (clips, scopes, grips, flashlights, suppressors) through an interactive workbench UI with a 3D weapon preview.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6056296)**
+
 ## Info
 
 | Key | Value |

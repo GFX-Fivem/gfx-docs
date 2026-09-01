@@ -2,6 +2,8 @@
 
 An in-game help and support ticket system for FiveM with a NUI interface. Players can browse categorized FAQ sections, search for answers, and create live support tickets that staff members can respond to in real time. Includes Steam profile picture integration and optional Discord logging.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5337683)**
+
 ## Info
 
 | Key | Value |

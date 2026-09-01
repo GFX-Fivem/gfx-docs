@@ -2,6 +2,8 @@
 
 A radial-menu based world marker system for FiveM that lets players place temporary map markers visible to all squad members. Players open a radial wheel, select a marker style, and a 3D marker with distance indicator is placed at the aimed location in the world. Markers automatically expire after a configurable duration.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5780367)**
+
 ---
 
 ## Info

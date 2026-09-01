@@ -2,6 +2,8 @@
 
 A custom PVP-oriented chat system for FiveM with a React-based NUI interface, supporting multiple chat groups (all, crew, squad), player muting, customizable name colors, player avatars, and admin features.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6503667)**
+
 ---
 
 ## Info

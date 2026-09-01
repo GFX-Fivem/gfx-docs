@@ -2,6 +2,8 @@
 
 EMP weapon and remote vehicle control system. Players can shoot an EMP projectile at vehicles using a custom weapon (`WEAPON_EMP`). The EMP attaches a visible device to the target vehicle's body. Once attached, the player can remotely manage the vehicle through an NUI control panel -- toggling the engine, lights, door locks, steering, and even destroying the engine.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5841962)**
+
 ## Info
 
 | Key | Value |

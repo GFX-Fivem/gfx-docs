@@ -2,6 +2,8 @@
 
 A FiveM radio prop script that attaches an interactive hand radio to the player with a DUI-powered screen, custom camera view, and interactive button support.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6592050)**
+
 ## Info
 
 | Key | Value |

@@ -1,5 +1,7 @@
 # gfx-lib
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/7053256)**
 ## Info
 
 | Key | Value |

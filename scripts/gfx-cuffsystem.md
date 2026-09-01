@@ -2,6 +2,8 @@
 
 A comprehensive handcuff and restraint system for FiveM featuring soft cuffs, hard cuffs, electronic cuffs with GPS tracking and remote shock, head bags, drag/escort mechanics, and vehicle placement for restrained players.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6015964)**
+
 ## Info
 
 | Key | Value |

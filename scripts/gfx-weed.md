@@ -2,6 +2,8 @@
 
 A comprehensive weed farming, processing, and selling system for FiveM. Players can plant seeds, grow plants with a genetics system, water and fertilize them, harvest buds or seeds, roll joints on processing tables, and sell joints to NPCs on the street.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6577874)**
+
 ---
 
 ## Info

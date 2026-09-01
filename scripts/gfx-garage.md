@@ -2,6 +2,8 @@
 
 A feature-rich garage system for FiveM with NUI vehicle preview, multi-type garage support (normal, impound, job, aircraft, boat), damage persistence, and framework-agnostic design.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5581696)**
+
 ---
 
 ## Info

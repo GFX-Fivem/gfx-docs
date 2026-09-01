@@ -2,6 +2,8 @@
 
 A crafting system for FiveM with a custom NUI interface, configurable recipes with material requirements, optional level gating, rarity tiers, and timed crafting progress.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6451573)**
+
 ## Info
 
 | Key | Value |

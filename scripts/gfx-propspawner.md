@@ -1,5 +1,7 @@
 # gfx-propspawner
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5881263)**
 ## Info
 
 | Key | Value |

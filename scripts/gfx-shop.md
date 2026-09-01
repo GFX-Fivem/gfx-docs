@@ -2,6 +2,8 @@
 
 NPC-based point shop system with a modern NUI interface. Players can buy and sell items (weapons, vehicles) through configurable NPC vendors using a points-based currency. Each item has separate buy and sell point values.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5429691)**
+
 ---
 
 ## Info

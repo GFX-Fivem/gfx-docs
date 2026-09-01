@@ -1,5 +1,7 @@
 # gfx-pvphud
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5502718)**
 ## Info
 
 | Key | Value |

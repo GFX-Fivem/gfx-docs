@@ -2,6 +2,8 @@
 
 NPC dialog system with an immersive NUI interface. Spawn configurable NPCs that players can interact with through 3D DrawText or target systems. When a dialog is opened, a scripted camera focuses on the NPC's face while the player selects from configurable response options that can trigger events or run custom functions.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5947425)**
+
 ---
 
 ## Info

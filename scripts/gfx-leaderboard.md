@@ -2,6 +2,8 @@
 
 A kill/death leaderboard system for FiveM with an in-game NUI scoreboard, 3D podium pedestals displaying the top players as peds with their skins, real-time stat tracking, per-weapon statistics, and profile cards.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5870184)**
+
 ---
 
 ## Info

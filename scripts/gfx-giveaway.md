@@ -2,6 +2,8 @@
 
 In-game giveaway system with a full NUI interface. Admins create giveaways with configurable reward types, entry fees, time limits, participant caps, and winner counts. Players join through the UI, and winners are randomly selected and rewarded automatically when the timer ends.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6339699)**
+
 ---
 
 ## Info

@@ -2,6 +2,8 @@
 
 A purely client-side camera transition smoother that replaces GTA V's instant hard cut between third- and first-person (V key) with a cinematic glide. Works on foot and in vehicles, both directions, with no framework dependency.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/7482044)**
+
 ---
 
 ## Info

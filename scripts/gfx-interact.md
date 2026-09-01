@@ -1,5 +1,7 @@
 # gfx-interact
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6185397)**
 ## Info
 
 | Key | Value |

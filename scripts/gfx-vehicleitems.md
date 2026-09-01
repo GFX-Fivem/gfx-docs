@@ -1,5 +1,7 @@
 # gfx-vehicleitems
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5484851)**
 ## Info
 
 | Key | Value |

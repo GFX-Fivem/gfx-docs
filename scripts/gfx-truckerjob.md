@@ -1,5 +1,7 @@
 # Gfx Truckerjob
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5987829)**
 ## Installation
 
 ### 1. Copy Files

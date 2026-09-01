@@ -2,6 +2,8 @@
 
 Claimable kit system with NUI interface. Players open a UI panel to view and claim configured kits (items, weapons, armor, etc.) with per-kit cooldown timers. Supports conditional access via custom functions (e.g., Discord role checks).
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5900037)**
+
 ---
 
 ## Info

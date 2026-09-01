@@ -1,5 +1,7 @@
 # gfx-deathcamv2
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6072416)**
 ## Info
 
 | Key | Value |

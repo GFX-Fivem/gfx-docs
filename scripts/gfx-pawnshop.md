@@ -1,5 +1,7 @@
 # gfx-pawnshop
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6324353)**
 ## Info
 
 | Key | Value |

@@ -2,6 +2,8 @@
 
 An in-game player-to-player marketplace system for FiveM. Players can list their inventory items for sale, browse listings from other players, purchase items, and claim earnings from sold items. Features a full NUI interface with seller profiles (Discord/Steam avatars), spam protection, and multi-framework support.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5935607)**
+
 ---
 
 ## Info

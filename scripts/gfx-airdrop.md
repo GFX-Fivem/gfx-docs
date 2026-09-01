@@ -2,6 +2,8 @@
 
 Automated airdrop system that spawns loot crates at random map locations on a configurable timer. Includes an admin NUI panel for creating, viewing, and deleting airdrops, with Discord webhook logging and a chance-based item reward system.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6551168)**
+
 ## Info
 
 | Key | Value |

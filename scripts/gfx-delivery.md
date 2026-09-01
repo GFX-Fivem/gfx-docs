@@ -2,6 +2,8 @@
 
 A delivery job script for FiveM featuring a full NUI interface, contract system, leveling progression, multiple delivery zones, package types with money multipliers, a leaderboard, and profile photo integration (Steam/Discord).
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6140361)**
+
 ## Info
 
 | Key | Value |

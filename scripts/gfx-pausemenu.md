@@ -2,6 +2,8 @@
 
 A custom pause menu replacement for FiveM that overrides the default GTA V pause menu with a modern NUI-based interface displaying character information, financials, and Steam profile integration.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5923630)**
+
 ---
 
 ## Info

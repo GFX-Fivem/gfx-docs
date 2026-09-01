@@ -2,6 +2,8 @@
 
 A chicken farming simulation script for FiveM. Players can purchase farms, place eggs, hatch them into chickens, feed and manage chickens, collect eggs produced by chickens, and sell eggs and chickens for profit.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6366245)**
+
 ## Info
 
 | Key | Value |

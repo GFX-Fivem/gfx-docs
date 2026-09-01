@@ -2,6 +2,8 @@
 
 A full-featured squad/party system for FiveM with a React-based NUI interface. Players can create squads, invite members, chat, and track teammates with map blips, nametags, and a HUD overlay showing member health and armor. Supports optional friendly fire protection between squad members.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6458678)**
+
 ---
 
 ## Info

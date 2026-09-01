@@ -2,6 +2,8 @@
 
 A lumberjack job script for FiveM with a full NUI interface, leveling system, axe tier upgrades, contract system, leaderboard, and tutorial mode.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6294560)**
+
 ---
 
 ## Info

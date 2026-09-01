@@ -1,5 +1,7 @@
 # GFX Killfeed
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/7060165)**
 | Key | Value |
 |-----|-------|
 | **Resource Name** | `gfx-killfeed` |

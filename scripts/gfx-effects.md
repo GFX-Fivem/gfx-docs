@@ -2,6 +2,8 @@
 
 Kill effects script that plays particle effects (PTFX) on the victim's body when a player gets a kill. Players can browse, preview, and select their preferred effect through a modern NUI interface. Supports VIP restrictions and job-based access control.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5595832)**
+
 ---
 
 ## Info

@@ -2,6 +2,8 @@
 
 A cinematic death camera script for FiveM. When a player is killed by another player, a camera locks onto the killer showing their name, avatar, health, armor, weapon used, and damage dealt. Supports both Discord and Steam profile pictures.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5632522)**
+
 ## Info
 
 | Key | Value |

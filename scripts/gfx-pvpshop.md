@@ -1,5 +1,7 @@
 # gfx-pvpshop
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6475203)**
 ## Info
 
 | Key | Value |

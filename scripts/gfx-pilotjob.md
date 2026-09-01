@@ -1,5 +1,7 @@
 # gfx-pilotjob
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5696108)**
 ## Info
 
 | Key | Value |

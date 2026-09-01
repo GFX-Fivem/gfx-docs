@@ -2,6 +2,8 @@
 
 In-game Tebex store UI for FiveM. Players redeem Tebex codes for coins and spend them on subscription tiers, time-limited boosts, and weapon skins -- all through a React-based NUI panel. Includes transaction history, refund system, and Discord webhook logging.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6150179)**
+
 ---
 
 ## Info

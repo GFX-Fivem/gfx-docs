@@ -2,6 +2,8 @@
 
 Team-based PvP arena system where players create or join lobbies, bet money, and compete in round-based team deathmatch across multiple maps with full profile tracking, leaderboards, and match history.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5913670)**
+
 ## Info
 
 | Key | Value |

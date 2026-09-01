@@ -1,5 +1,7 @@
 # gfx-safezone
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6071825)**
 | Key | Value |
 |-----|-------|
 | **Author** | GFX Development |

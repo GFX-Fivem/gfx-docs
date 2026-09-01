@@ -2,6 +2,8 @@
 
 Dynamic PvP redzone system that creates rotating combat zones on the map. Players inside zones are tracked with kill/death stats, a leaderboard UI, kill leader blips, and configurable rewards for both per-kill and end-of-round leaders.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5554221)**
+
 ---
 
 ## Info

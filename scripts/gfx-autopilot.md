@@ -2,6 +2,8 @@
 
 A Tesla-style autopilot system for FiveM that adds autonomous driving, parking assist, emergency mode, and a live map navigation UI to configurable electric vehicles.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6149924)**
+
 ## Info
 
 | Key | Value |

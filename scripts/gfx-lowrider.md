@@ -2,6 +2,8 @@
 
 1v1 lowrider hydraulic duel system where players compete by performing hydraulic jumps at designated duel zones. Players join with allowed lowrider vehicles, get teleported to spawn positions, and use directional hydraulic controls to score points via a rhythm-based NUI interface. The duel ends when a player reaches the max score or the timer runs out.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5349600)**
+
 ## Info
 
 | Key | Value |

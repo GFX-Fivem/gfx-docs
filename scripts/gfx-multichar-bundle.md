@@ -5,6 +5,8 @@ screen, picks a character, and chooses where to spawn. They are documented toget
 they **hand off to each other** — installed alone each works, installed together the seams
 between them disappear.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/7632508)**
+
 | Key | Value |
 |-----|-------|
 | **Resources** | `gfx-loadingscreen`, `gfx-multicharv2`, `gfx-spawnv2` |

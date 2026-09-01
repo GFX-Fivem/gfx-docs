@@ -1,5 +1,7 @@
 # gfx-mdt
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5884334)**
 ## Info
 
 | Key | Value |

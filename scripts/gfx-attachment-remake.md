@@ -2,6 +2,8 @@
 
 A weapon attachment bench system for FiveM that allows players to equip and remove weapon attachments through an interactive NUI interface at configurable workbench locations.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/6525396)**
+
 ## Info
 
 | Key | Value |

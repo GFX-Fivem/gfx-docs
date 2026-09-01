@@ -1,5 +1,7 @@
 # gfx-hitmarker
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5801300)**
 ## Info
 
 | Key | Value |

@@ -2,6 +2,8 @@
 
 A FiveM squad/party system that allows players to create, join, and manage squads with up to 4 members. Includes member blips on the map, GamerTag name displays, world markers, friendly fire protection, and a HUD showing squad member health/armor status.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5359374)**
+
 ---
 
 ## Info

@@ -1,5 +1,7 @@
 # gfx-lootbag
 
+
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5467011)**
 ## Info
 
 | Key | Value |

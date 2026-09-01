@@ -2,6 +2,8 @@
 
 A custom FiveM chat replacement with NUI interface, featuring multiple chat visibility modes, admin moderation tools (kick/mute from chat), word filtering, spam protection, auto-announcements, and Discord logging.
 
+**[Get it on gfxscripts.com](https://gfxscripts.com/package/5350715)**
+
 ## Info
 
 | Key | Value |
