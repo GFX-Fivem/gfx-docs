@@ -50,6 +50,7 @@
 
 ## Job Scripts
 
+* [Doorlock & Locksmith Job](scripts/gfx-doorlock.md)
 * [Drug Empire](scripts/gfx-drugempire.md)
 
 * [Lumberjack](scripts/gfx-lumberjack.md)
