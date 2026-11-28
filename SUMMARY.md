@@ -51,6 +51,7 @@
 ## Job Scripts
 
 * [Doorlock & Locksmith Job](scripts/gfx-doorlock.md)
+* [Makeup & Nail Studio](scripts/gfx-beauty.md)
 * [Drug Empire](scripts/gfx-drugempire.md)
 
 * [Lumberjack](scripts/gfx-lumberjack.md)
@@ -85,6 +86,7 @@
 * [Kit](scripts/gfx-kit.md)
 * [Airdrop](scripts/gfx-airdrop.md)
 * [Banking](scripts/gfx-banking.md)
+* [ATM Robbery & Banking](scripts/gfx-atm.md)
 
 ## Multichar Bundle
 

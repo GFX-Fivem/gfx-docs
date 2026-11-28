@@ -10,7 +10,7 @@ A complete doorlock for FiveM roleplay servers: doors grouped into buildings tha
 |---|---|
 | **Name** | gfx-doorlock |
 | **Author** | GFX Development |
-| **Version** | 1.2.0 |
+| **Version** | 1.3.0 |
 | **FX Version** | Cerulean |
 | **Game** | GTA5 |
 | **Lua 5.4** | Yes |
@@ -28,7 +28,7 @@ Doors sit in **buildings**, and buildings sit in other buildings. A door can tak
 
 Doors can open on a **schedule** (shop hours, with dated exceptions), ask for a **passcode**, take a **keycard** with a minimum level, read a character's **fingerprint or retina**, open with a **physical key** cut for that door, or be **lockpicked** with a minigame that plays differently per pick. Police can **ram**, blow or hack a door open; a forced door stays open until it is repaired.
 
-The way a door shows itself is picked per door and per feature: **immersive** (a keypad, card reader or scanner prop next to the door with a live screen), **3d** (text over the door) or **ui** (an overlay). When a mode cannot show something it falls back to the next one.
+The way a door shows itself is picked per door and per feature: **immersive** (a keypad, card reader or scanner prop next to the door with a live screen), **3d** (text over the door) or **ui** (an overlay). When a mode cannot show something it falls back to the next one. The screen interfaces (panel, overlay, creator, passcode, lockpick, shop, locksmith) come in two styles, **Glass** or **GFX BLOCK**, switched from the panel.
 
 Players with the locksmith job take **contracts** around the city: rekey a home, fit a deadbolt or keypad lock, crack a customer's safe. They level up, order supplies to the shop, and a boss runs the staff and the company account.
 
@@ -43,6 +43,7 @@ Players with the locksmith job take **contracts** around the city: rekey a home,
 | **A target script** | Optional: `ox_target`, `qb-target`, `sleepless_interact`, `interact`, or your own. Without one, doors use a key prompt |
 | **A voice resource** | Optional, for intercom calls: pma-voice, saltychat, tokovoip, mumble-voip or yaca |
 | **gfx-phone** | Optional, for the Locks phone app |
+| **OP Gangs** (`op-crime`) | Optional, for the Organisation and Turf access rules |
 | **A dispatch script** | Optional, for police alerts (found through gfx-lib). Without one, on-duty police get a notification |
 | **Game build 2699+** | The status panel uses a keypad prop from that build |
 
@@ -351,6 +352,7 @@ The first time an admin opens the panel, gfx-doorlock looks for the doorlock the
 - Database doorlocks are offered even after their folder was deleted, as long as the table is still there.
 - cd_doorlock 2.1.1+ with its SQL option keeps doors in a table that is not documented. Only `door_data.json` is read, so doors added after the switch to SQL are not in it.
 - vRP permissions become group conditions with the same name. Check them in the preview.
+- Doors from another doorlock are often saved up to a metre off the real door (qb-doorlock's own MRPD doors are). A leaf with no door of its model on its spot is moved onto the nearest free one within `Config.LeafSnap.radius` on every client. When an admin walks past, the fix is saved to the database (logged as `admin_leaf_snap`); an interaction point that was the leaf's own spot moves with it. `/doordebug` shows how far each leaf was moved.
 
 **Panel > Import** also takes pasted data:
 
@@ -377,7 +379,7 @@ Every import has a preview that lists what will be created, what is skipped and 
 | **Buildings** | Group doors, share rules and schedules, start lockdowns and seals |
 | **Logs** | Who opened, locked or tried which door, with filters |
 | **Import** | Bring doors over from another doorlock or a preset, export to ox_doorlock format |
-| **Appearance** | How doors show themselves by default (immersive, 3d, ui) and per feature |
+| **Appearance** | How doors show themselves by default (immersive, 3d, ui) and per feature, and the interface style (Glass or GFX BLOCK) for every player |
 | **Locksmith** | Work spots, the public shop and its points, what each job needs, levels and XP |
 | **Settings** | Server-wide options saved from the panel, over `config.lua` |
 | **Self-test** | What the server detected and what needs attention |
@@ -389,6 +391,8 @@ Every import has a preview that lists what will be created, what is skipped and 
 1. A free camera flies around the area. Click the door leaves the door is made of (one for a single door, two for a double door, more for a multi-leaf door).
 2. Set the point players use the door from, and the props next to it (a keypad, card reader or scanner, an exit button inside, intercom units).
 3. Fill in the form: name, type, building, rules, options. Save.
+
+A prop on the inside wall right at an MLO's door frame is put into the room in front of its face, so it is drawn from inside. A prop on the street side stays outside.
 
 Door types: `single`, `double`, `multi` (three or more leaves as one door), `sliding`, `double_sliding`, `garage`, `gate`, `vault` (a heavy door turned by script).
 
@@ -410,6 +414,7 @@ Door types: `single`, `double`, `multi` (three or more leaves as one door), `sli
 | `/locksmith` | locksmith job | Opens the locksmith office anywhere |
 | `/locksmithcancel` | locksmith job | Cancels the current contract |
 | `/doorsound` | admin | Plays the lock sound candidates to pick one by ear |
+| `/doordebug` | admin | Prints the nearest door's state to the F8 console, with how far each leaf was moved onto the real door |
 
 Command names are in `Config.Commands` (and `Config.Locksmith.office.command`).
 
@@ -421,7 +426,7 @@ Players can rebind every key in **GTA Settings > Key Bindings > FiveM**.
 |---|---|---|
 | `E` | Lock / unlock the door the prompt is on | `Config.InteractKey` |
 | `G` | Pick the lock of the nearest door that allows it | `Config.LockpickKey` |
-| `K` | Knock on a locked door | `Config.KnockKey` |
+| `K` | Knock on a locked door (not on a door that turned knocking off) | `Config.KnockKey` |
 | `J` | Bring the camera to the door's screen prop | `Config.InspectKey` |
 | `H` | Hack an electronic lock (with the hacking device) | `Config.Breach.hack.key` |
 | `Y` | Garage remote: works the nearest garage door or gate from a vehicle | `Config.GarageRemote.key` |
@@ -438,8 +443,8 @@ The order of checks is: seal, lockdown, deny, required, admin bypass, conditions
 | Condition | Fields | Passes when |
 |---|---|---|
 | `job` | `name`, `minGrade?`, `onDuty?` | The player has the job at that grade or higher (on duty when asked) |
-| `gang` | `name`, `minGrade?` | The player is in the gang at that grade or higher |
-| `group` | `name`, `minGrade?` | The job, the gang, or (Qbox) any of the character's jobs or gangs |
+| `gang` | `name`, `minGrade?` | The player is in the gang at that grade or higher (or in an OP Gangs organisation of that name or number) |
+| `group` | `name`, `minGrade?` | The job, the gang, (Qbox) any of the character's jobs or gangs, or an OP Gangs organisation of that name or number |
 | `identifier` | `value` | The character's identifier / citizenid |
 | `item` | `name`, `count?`, `metadata?`, `consume?` | The player carries the item (with that metadata; numbers are minimums) |
 | `ace` | `value` | The player has the ACE permission |
@@ -448,6 +453,8 @@ The order of checks is: seal, lockdown, deny, required, admin bypass, conditions
 | `schedule` | `open` | The door's schedule window is open (or closed with `open = false`) |
 | `switch` | `name`, `on` | A named switch is on (or off) |
 | `biometric` | `value` | This character, read by a fingerprint or retina scanner |
+| `org` | `id`, `label?`, `ranks?` | The player is in this OP Gangs organisation (with `ranks`: only those rank names) |
+| `turf` | `id`, `label?` | The player's OP Gangs organisation controls this turf zone |
 | `custom` | `name`, `args?` | Your own function returns true (see [Custom conditions](#custom-conditions)) |
 
 **Keycards** are `item` conditions with metadata. Numbers are minimums, so this door opens for a level 2 card or higher:
@@ -470,6 +477,16 @@ A schedule is a list of windows (days and times) with dated exceptions. `unlock`
 - **Seal** closes a door or a whole building with a reason and an organisation. It is put on with the seal kit item at the door, with `/doorseal`, or from the panel (`Config.Seal.method`). A padlock hangs on the door with the time left on its screen. With `Config.Seal.breakable` a seal can be broken with a lockpick (logged and alerted).
 - Nothing opens a sealed door or one in lockdown: not rules, not heists, not a phone.
 
+### OP Gangs
+
+With OP Gangs running (`op-crime`, the resource name is `Config.OpGangs.resource`), two more rule types appear in the panel, which lists the organisations and turfs from op-crime. Without it both types are hidden.
+
+- **Organisation** lets in one organisation's members, optionally only the ranks listed by name: `{ type = 'org', id = 3, ranks = { 'boss', 'underboss' } }`.
+- **Turf** lets in whichever organisation controls a turf zone: `{ type = 'turf', id = 2 }`. The door changes owner with the turf, and the change is logged (`turf_changed`).
+- **Gang** and **Group** rules also match an OP Gangs organisation by its name or number, so doors brought over from ox_doorlock with OP Gangs' groups keep working. Only a minimum grade of 0 works there: OP Gangs ranks are names.
+
+The player's organisation is read from OP Gangs' state bags (`gangId`, `gangName`, `gangRankName`), with its exports as a fallback. The first answer of each export is printed to the server console once. The readers are in `server/server_open.lua` if your OP Gangs version answers differently.
+
 ---
 
 ## Configuration
@@ -489,6 +506,7 @@ Everything is in `config.lua`. Secrets are in `server/server_config.lua`. Settin
 | `Config.DefaultPersist` | `'last'` | After a restart a door goes back to its default state (`'default'`), keeps its last state (`'last'`) or follows its schedule (`'schedule'`) |
 | `Config.Timezone` | `nil` | `nil` = server time, else an hour offset from UTC (e.g. `3`) |
 | `Config.Commands` | | Command names (`panel`, `creator`, `why`, `lockdown`, `seal`, `unseal`, `switch`) |
+| `Config.OpGangs.resource` | `'op-crime'` | The OP Gangs resource, for the Organisation and Turf rules |
 
 ### Interaction
 
@@ -501,7 +519,7 @@ Everything is in `config.lua`. Secrets are in `server/server_config.lua`. Settin
 | `Config.KnockKey` | `'K'` | Knock key |
 | `Config.InspectKey` | `'J'` | Brings the camera to the door's screen prop |
 | `Config.FreeLock` | `'opener'` | Who may lock an open electronic lock without the card or code: `'opener'`, `'anyone'` or `'off'` |
-| `Config.Knock` | `cooldown = 6`, `soundRange = 15.0`, `notifyRange = 40.0` | Knocking: everyone near hears it, keyholders within `notifyRange` get a notification |
+| `Config.Knock` | `cooldown = 6`, `soundRange = 15.0`, `notifyRange = 40.0` | Knocking: everyone near hears it, keyholders within `notifyRange` get a notification. `false`: no knocking anywhere. A door can turn it off for itself (Doors > Edit > General > Can be knocked on, `options.knock = false`) |
 | `Config.DefaultDistance` | `2.0` | Metres from the door's point |
 | `Config.TypeDistance` | `garage = 7.0`, `gate = 9.0` | Longer reach for doors used from a car |
 | `Config.GarageRemote` | `enabled = true`, `key = 'Y'`, `range = 25.0` | Works the nearest garage door or gate from a vehicle |
@@ -563,7 +581,7 @@ Each door can turn breach methods off, or ask for its own items and jobs, in the
 |---|---|---|
 | `Config.Intercom.enabled` | `true` | A call panel outside, an answering unit inside |
 | `Config.Intercom.voice` | `'auto'` | First running of pma-voice, saltychat, tokovoip, mumble-voip, yaca; or one by name; `false` = no voice |
-| `Config.Intercom.pushToTalk` | `true` | Heard at the other end only while holding `talkKey` (pma-voice) |
+| `Config.Intercom.pushToTalk` | `true` | Heard at the other end only while holding `talkKey`, at any distance and through a radio filter (pma-voice) |
 | `Config.Intercom.speaker` | `enabled = true`, `range = 2.5` | Players near either end join the call |
 | `Config.Intercom.video` | `enabled = true` | The inside unit shows the caller's face |
 | `Config.Intercom.ringSeconds` / `talkSeconds` | `30` / `180` | Ring and call length |
@@ -586,6 +604,7 @@ Each door can turn breach methods off, or ask for its own items and jobs, in the
 | Option | Default | Description |
 |---|---|---|
 | `Config.Presentation.default` | `'immersive'` | `'immersive'`, `'3d'` or `'ui'` |
+| `Config.Presentation.style` | `'glass'` | The look of every screen interface (panel, overlay, creator, passcode, lockpick, shop, locksmith): `'glass'` (rounded, frosted) or `'block'` (GFX BLOCK: square, flat, slash cuts). Switched live from the panel (Appearance > Presentation > Interface style) for every player. Prop screens and the phone app keep their own look |
 | `Config.Presentation.features` | `{ hint = 'ui' }` | Mode per feature: `hint`, `status`, `passcode`, `keycard`, `lockdown`, `seal`, `schedule`, `timer`, `lockout`, `progress`, `denied` |
 | `Config.Presentation.hints` | `true` | Key hints ("[E] Lock") |
 | `Config.Presentation.immersive.maxActive` | `4` | Live screens at the same time (nearest win) |
@@ -603,9 +622,10 @@ The `props` table holds the measured screen positions of each prop model. Change
 |---|---|---|
 | `Config.Shop` | lockpicks, blanks, keyring, keycard | A shop anyone uses at the locksmith counters and at points set in the panel. `payment`: `'both'`, `'cash'` or `'bank'` |
 | `Config.Sounds` | | Game sounds or your own files for lock, unlock, granted, denied, key, knock |
-| `Config.Logs` | 30 days | Which actions are logged; `denied` is off (noisy) |
+| `Config.Logs` | 30 days | Which actions are logged; `denied` is off (noisy); `turf` logs an OP Gangs turf behind a door changing hands |
 | `Config.Compat` | `ox = true`, `qb = true` | See [ox_doorlock and qb-doorlock scripts](#ox_doorlock-and-qb-doorlock-scripts) |
 | `Config.StreamCellSize` / `StreamRadius` | `64.0` / `1` | Doors are registered with the game only near the player |
+| `Config.LeafSnap` | `enabled = true`, `radius = 1.5`, `save = true` | A leaf saved off the real door (common with imported doors) is moved onto the nearest door of its model within `radius` metres. `save`: the fix is written to the database when an admin walks past |
 | `Config.RateLimit` | 6 requests per 2 s | Server protection per player |
 | `Config.DistanceTolerance` | `2.5` | Extra metres allowed on top of a door's distance |
 
@@ -925,7 +945,7 @@ These stay readable in the escrow version.
 | `config.lua` | All settings |
 | `locales/*.lua` | Texts |
 | `server/server_config.lua` | Webhook, Discord bot (server only) |
-| `server/server_open.lua` | Gangs and groups, Discord roles, police dispatch, custom conditions, `onStateChanged`, the locksmith stash |
+| `server/server_open.lua` | Gangs and groups, OP Gangs, Discord roles, police dispatch, custom conditions, `onStateChanged`, the locksmith stash |
 | `client/client_open.lua` | Lockpick and hack minigames and their difficulty, animations, hand props, the pick set, `onResult` |
 | `client/target_open.lua` | Your own target or interaction script (`Config.Target = 'custom'`) |
 | `shared/locksmith_shop.lua` | Where each prop in the big locksmith shop stands |
